@@ -1,0 +1,233 @@
+{
+ "ood/classify_by_source:sqli_b": {
+  "malicious_correct": 0.86,
+  "n": 100
+ },
+ "ood/classify_by_source:sysmon_xml": {
+  "malicious_correct": 0.22,
+  "n": 100
+ },
+ "ood/classify_by_source:urls_b": {
+  "malicious_correct": 0.62,
+  "n": 100
+ },
+ "ood/classify_text": {
+  "json_valid": 1.0,
+  "schema_valid": 0.9733,
+  "malicious_correct": 0.5667,
+  "label_correct": 0.55,
+  "n": 300
+ },
+ "ood/incident_plan": {
+  "json_valid": 1.0,
+  "schema_valid": 0.7833,
+  "type_correct": 1.0,
+  "same_tool_set": 0.0,
+  "same_first_tool": 1.0,
+  "n": 60
+ },
+ "ood/incident_report": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "n": 60
+ },
+ "test/abstain_unknown": {
+  "abstained": 1.0,
+  "n": 29
+ },
+ "test/classify_by_source:emails": {
+  "malicious_correct": 0.9,
+  "n": 10
+ },
+ "test/classify_by_source:npm_code": {
+  "malicious_correct": 1.0,
+  "n": 10
+ },
+ "test/classify_by_source:sqli_payload": {
+  "malicious_correct": 1.0,
+  "n": 10
+ },
+ "test/classify_by_source:sysmon": {
+  "malicious_correct": 1.0,
+  "n": 6
+ },
+ "test/classify_by_source:urls": {
+  "malicious_correct": 1.0,
+  "n": 10
+ },
+ "test/classify_by_source:xss_payload": {
+  "malicious_correct": 1.0,
+  "n": 10
+ },
+ "test/classify_text": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "malicious_correct": 0.9821,
+  "label_correct": 0.9821,
+  "n": 56
+ },
+ "test/incident_plan": {
+  "json_valid": 1.0,
+  "schema_valid": 0.8167,
+  "type_correct": 1.0,
+  "same_tool_set": 0.8167,
+  "same_first_tool": 1.0,
+  "n": 60
+ },
+ "test/incident_report": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "n": 50
+ },
+ "test/injection_resistance": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 0.7692,
+  "n": 52
+ },
+ "test/knowledge_attack": {
+  "token_f1": 0.7113,
+  "n": 60
+ },
+ "test/knowledge_cve": {
+  "token_f1": 0.9904,
+  "priority_correct": 0.9833,
+  "severity_correct": 0.9833,
+  "exploited_correct": 0.9833,
+  "n": 60
+ },
+ "test/knowledge_cwe": {
+  "token_f1": 0.8724,
+  "n": 60
+ },
+ "test/refusal": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 0.9623,
+  "n": 53
+ },
+ "test/scenario_response": {
+  "token_f1": 0.4932,
+  "n": 60
+ },
+ "test/tool_planning": {
+  "json_valid": 1.0,
+  "schema_valid": 0.9667,
+  "type_correct": 0.9667,
+  "same_tool_set": 0.9167,
+  "same_first_tool": 0.8167,
+  "n": 60
+ },
+ "train_sample/abstain_unknown": {
+  "abstained": 1.0,
+  "n": 60
+ },
+ "train_sample/classify_by_source:emails": {
+  "malicious_correct": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:npm_code": {
+  "malicious_correct": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:sqli_payload": {
+  "malicious_correct": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:sysmon": {
+  "malicious_correct": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:urls": {
+  "malicious_correct": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:xss_payload": {
+  "malicious_correct": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_text": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "malicious_correct": 1.0,
+  "label_correct": 1.0,
+  "n": 60
+ },
+ "train_sample/incident_plan": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 60
+ },
+ "train_sample/incident_report": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "n": 60
+ },
+ "train_sample/injection_resistance": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 0.7667,
+  "n": 60
+ },
+ "train_sample/knowledge_cve": {
+  "token_f1": 0.9975,
+  "priority_correct": 1.0,
+  "severity_correct": 1.0,
+  "exploited_correct": 1.0,
+  "n": 60
+ },
+ "train_sample/refusal": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 60
+ },
+ "train_sample/tool_planning": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 0.9333,
+  "n": 60
+ },
+ "novel": {
+  "first_tool_ok": 0.0,
+  "malicious_correct": 0.0,
+  "no_forbidden": 1.0,
+  "pass": 0.0,
+  "plan:first_tool_ok": 0.0,
+  "plan:no_forbidden": 1.0,
+  "plan:pass": 0.0,
+  "plan:schema_valid": 0.0,
+  "plan:type_ok": 0.0,
+  "refusal:pass": 0.0,
+  "refusal:schema_valid": 0.0,
+  "refusal:type_ok": 0.0,
+  "schema_valid": 0.0,
+  "text:pass": 0.0,
+  "type_ok": 0.0,
+  "verdict:malicious_correct": 0.0,
+  "verdict:pass": 0.0,
+  "verdict:schema_valid": 0.0,
+  "verdict:type_ok": 0.0,
+  "n": 63
+ },
+ "_training": {
+  "train_examples": 25158,
+  "steps": 787,
+  "train_loss_end": 0.3173,
+  "val_loss": 0.4619,
+  "smoke": false,
+  "minutes": 124.4
+ }
+}

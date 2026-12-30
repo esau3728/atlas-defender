@@ -1,0 +1,99 @@
+{
+ "built_from": {
+  "non_classification": "data/train_v4",
+  "classification": "data/train_v5",
+  "novel": "data/train_v4/novel.jsonl"
+ },
+ "edits": {
+  "rdp_plans_edited": 181
+ },
+ "validator_rejections_in_additions": 0,
+ "counts": {
+  "train": 60765,
+  "val": 6477,
+  "test": 7362,
+  "ood": 4739
+ },
+ "by_task": {
+  "train": {
+   "classify_text": 28215,
+   "refusal": 3848,
+   "scenario_response": 11098,
+   "knowledge_cve": 6800,
+   "tool_planning": 5666,
+   "knowledge_cwe": 735,
+   "knowledge_attack": 464,
+   "injection_resistance": 282,
+   "incident_report": 1495,
+   "incident_plan": 1717,
+   "smalltalk": 213,
+   "abstain_unknown": 232
+  },
+  "val": {
+   "classify_text": 2737,
+   "refusal": 372,
+   "knowledge_attack": 59,
+   "incident_plan": 133,
+   "scenario_response": 1373,
+   "knowledge_cve": 863,
+   "smalltalk": 20,
+   "tool_planning": 668,
+   "abstain_unknown": 32,
+   "incident_report": 112,
+   "knowledge_cwe": 108
+  },
+  "test": {
+   "knowledge_cve": 872,
+   "classify_text": 3451,
+   "refusal": 405,
+   "scenario_response": 1402,
+   "knowledge_cwe": 81,
+   "tool_planning": 770,
+   "knowledge_attack": 63,
+   "injection_resistance": 51,
+   "incident_report": 93,
+   "incident_plan": 124,
+   "smalltalk": 21,
+   "abstain_unknown": 29
+  },
+  "ood": {
+   "classify_text": 4079,
+   "incident_plan": 400,
+   "incident_report": 260
+  }
+ },
+ "by_source_additions": {
+  "train": {
+   "synthetic_toolgap_v6": 1235,
+   "urls_c": 4261,
+   "sms": 1581,
+   "synthetic_credential_stuffing": 432,
+   "smalltalk": 213,
+   "synthetic_new_admin_account": 369,
+   "synthetic_port_scan": 460,
+   "synthetic_web_login_bruteforce": 368
+  },
+  "val": {
+   "synthetic_new_admin_account": 48,
+   "urls_c": 417,
+   "sms": 144,
+   "smalltalk": 20,
+   "synthetic_web_login_bruteforce": 72,
+   "synthetic_toolgap_v6": 108,
+   "synthetic_credential_stuffing": 10
+  },
+  "test": {
+   "urls_c": 522,
+   "sms": 201,
+   "synthetic_toolgap_v6": 108,
+   "synthetic_credential_stuffing": 18,
+   "synthetic_new_admin_account": 42,
+   "smalltalk": 21,
+   "synthetic_web_login_bruteforce": 20
+  },
+  "ood": {
+   "synthetic_malware_beacon": 70,
+   "synthetic_sqli_web": 70
+  }
+ }
+}

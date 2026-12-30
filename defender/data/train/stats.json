@@ -1,0 +1,75 @@
+{
+ "total": 78759,
+ "by_split": {
+  "train": 62892,
+  "test": 7949,
+  "val": 7918
+ },
+ "by_task": {
+  "incident_plan": 1315,
+  "classify_text": 39166,
+  "scenario_response": 13873,
+  "knowledge_cve": 13065,
+  "tool_planning": 6180,
+  "injection_resistance": 256,
+  "knowledge_attack": 2276,
+  "knowledge_cwe": 924,
+  "incident_report": 1040,
+  "refusal": 664
+ },
+ "by_task_split": {
+  "classify_text": {
+   "train": 31354,
+   "test": 3888,
+   "val": 3924
+  },
+  "incident_plan": {
+   "train": 1045,
+   "val": 125,
+   "test": 145
+  },
+  "incident_report": {
+   "train": 845,
+   "val": 98,
+   "test": 97
+  },
+  "injection_resistance": {
+   "train": 208,
+   "val": 28,
+   "test": 20
+  },
+  "knowledge_attack": {
+   "train": 1798,
+   "test": 241,
+   "val": 237
+  },
+  "knowledge_cve": {
+   "val": 1317,
+   "train": 10401,
+   "test": 1347
+  },
+  "knowledge_cwe": {
+   "train": 735,
+   "val": 108,
+   "test": 81
+  },
+  "refusal": {
+   "train": 518,
+   "val": 70,
+   "test": 76
+  },
+  "scenario_response": {
+   "train": 11099,
+   "test": 1401,
+   "val": 1373
+  },
+  "tool_planning": {
+   "train": 4889,
+   "val": 638,
+   "test": 653
+  }
+ },
+ "rejected_by_validator": 0,
+ "dropped_conflicting_prompts": 3159,
+ "dropped_duplicate_prompts": 2036
+}

@@ -1,0 +1,24 @@
+# Too large to keep locally: attach these to the Kaggle notebook
+chethuhn/network-intrusion-dataset	230 MB
+mrwellsdavid/unsw-nb15	149 MB
+ericanacletoribeiro/cicids2017-cleaned-and-preprocessed	200 MB
+solarmainframe/ids-intrusion-csv	1637 MB
+tarundhamor/cicids-2019-dataset	1195 MB
+aryashah2k/nfuqnidsv2-network-intrusion-detection-dataset	2084 MB
+mohamedamineferrag/edgeiiotset-cyber-security-dataset-of-iot-iiot	1666 MB
+madhavmalhotra/unb-cic-iot-dataset	2841 MB
+mkashifn/nbaiot-dataset	1796 MB
+mryanm/luflow-network-intrusion-detection-data-set	4702 MB
+ymirsky/network-attack-dataset-kitsune	18531 MB
+signalspikes/internet-port-scan-1	739 MB
+mariusciepluch/log2ml-blindtest-maldoc-activity-capture	7179 MB
+Microsoft/microsoft-security-incident-prediction	513 MB
+masjohncook/cremev2-datasets	138 MB
+icsdataset/hai-security-dataset	798 MB
+girish17019/cvefixes-vulnerable-and-fixed-code	374 MB
+aksingh2411/dataset-of-malicious-and-benign-webpages	950 MB
+dhoogla/bodmas	728 MB
+greimas/malware-and-goodware-dynamic-analysis-reports	197 MB
+khaledwrightedu/malware-analysis-and-obfuscation-dataset-v1-0	657 MB
+matthewfields/malware-as-images	10657 MB
+amester/malflow	18772 MB

@@ -1,0 +1,75 @@
+{
+ "total": 68485,
+ "by_split": {
+  "test": 6408,
+  "train": 51861,
+  "val": 5697,
+  "ood": 4519
+ },
+ "by_task_split": {
+  "abstain_unknown": {
+   "val": 32,
+   "train": 232,
+   "test": 29
+  },
+  "classify_text": {
+   "train": 22373,
+   "val": 2176,
+   "ood": 3999,
+   "test": 2728
+  },
+  "incident_plan": {
+   "train": 893,
+   "ood": 260,
+   "val": 87,
+   "test": 74
+  },
+  "incident_report": {
+   "train": 664,
+   "val": 68,
+   "ood": 260,
+   "test": 48
+  },
+  "injection_resistance": {
+   "train": 290,
+   "test": 49
+  },
+  "knowledge_attack": {
+   "test": 63,
+   "train": 464,
+   "val": 59
+  },
+  "knowledge_cve": {
+   "train": 6800,
+   "val": 863,
+   "test": 872
+  },
+  "knowledge_cwe": {
+   "train": 735,
+   "val": 108,
+   "test": 81
+  },
+  "refusal": {
+   "train": 2629,
+   "test": 292,
+   "val": 263
+  },
+  "scenario_response": {
+   "test": 1402,
+   "train": 11098,
+   "val": 1373
+  },
+  "tool_planning": {
+   "train": 5683,
+   "test": 770,
+   "val": 668
+  }
+ },
+ "rejected_by_validator": 0,
+ "dropped": {
+  "dropped_conflicting_prompts": 3396,
+  "dropped_duplicate_prompts": 1253,
+  "dropped_leaky_group": 88,
+  "dropped_class_balance": 5636
+ }
+}

@@ -1,0 +1,971 @@
+{
+ "ood/by_source:synthetic_malware_beacon": {
+  "json_valid": 1.0,
+  "schema_valid": 0.275,
+  "type_correct": 1.0,
+  "same_tool_set": 0.0,
+  "same_first_tool": 0.0,
+  "contains_gold_tools": 0.0,
+  "invented_tool": 0.125,
+  "n": 40
+ },
+ "ood/by_source:synthetic_sqli_web": {
+  "json_valid": 0.925,
+  "schema_valid": 0.55,
+  "type_correct": 0.925,
+  "same_tool_set": 0.1,
+  "same_first_tool": 0.925,
+  "contains_gold_tools": 0.175,
+  "invented_tool": 0.35,
+  "n": 40
+ },
+ "ood/by_source:synthetic_ssh_bruteforce": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 80
+ },
+ "ood/classify_by_source:probe_wording": {
+  "malicious_correct": 0.825,
+  "recall_benign": 0.8824,
+  "recall_malicious": 0.7826,
+  "n": 80
+ },
+ "ood/classify_by_source:sqli_b": {
+  "malicious_correct": 1.0,
+  "recall_malicious": 1.0,
+  "recall_benign": 1.0,
+  "n": 100
+ },
+ "ood/classify_by_source:urls_b": {
+  "malicious_correct": 0.88,
+  "recall_malicious": 0.9259,
+  "recall_benign": 0.8261,
+  "n": 100
+ },
+ "ood/classify_text": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "malicious_correct": 0.9071,
+  "label_correct": 0.8643,
+  "n": 280
+ },
+ "ood/incident_plan": {
+  "json_valid": 0.975,
+  "schema_valid": 0.6083,
+  "type_correct": 0.975,
+  "same_tool_set": 0.3667,
+  "same_first_tool": 0.6417,
+  "contains_gold_tools": 0.3917,
+  "invented_tool": 0.1583,
+  "n": 120
+ },
+ "ood/incident_report": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "n": 40
+ },
+ "ood_constrained/by_source:synthetic_malware_beacon": {
+  "json_valid": 1.0,
+  "schema_valid": 0.45,
+  "type_correct": 1.0,
+  "same_tool_set": 0.0,
+  "same_first_tool": 0.0,
+  "contains_gold_tools": 0.0,
+  "invented_tool": 0.0,
+  "n": 40
+ },
+ "ood_constrained/by_source:synthetic_sqli_web": {
+  "json_valid": 1.0,
+  "schema_valid": 0.8,
+  "type_correct": 1.0,
+  "same_tool_set": 0.2,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 0.25,
+  "invented_tool": 0.0,
+  "n": 40
+ },
+ "ood_constrained/by_source:synthetic_ssh_bruteforce": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 40
+ },
+ "ood_constrained/incident_plan": {
+  "json_valid": 1.0,
+  "schema_valid": 0.75,
+  "type_correct": 1.0,
+  "same_tool_set": 0.4,
+  "same_first_tool": 0.6667,
+  "contains_gold_tools": 0.4167,
+  "invented_tool": 0.0,
+  "n": 120
+ },
+ "test/abstain_unknown": {
+  "abstained": 1.0,
+  "n": 29
+ },
+ "test/by_source:chat_check_v7": {
+  "json_valid": 0.75,
+  "schema_valid": 0.75,
+  "type_correct": 0.75,
+  "same_tool_set": 0.75,
+  "same_first_tool": 0.75,
+  "contains_gold_tools": 0.75,
+  "invented_tool": 0.0,
+  "n": 4
+ },
+ "test/by_source:contrast_v7": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 2
+ },
+ "test/by_source:smalltalk": {
+  "plain_text": 1.0,
+  "token_f1": 0.6042,
+  "n": 21
+ },
+ "test/by_source:smalltalk_v7": {
+  "plain_text": 1.0,
+  "token_f1": 0.7158,
+  "n": 19
+ },
+ "test/by_source:synthetic": {
+  "json_valid": 1.0,
+  "schema_valid": 0.9789,
+  "type_correct": 0.9579,
+  "same_tool_set": 0.9053,
+  "same_first_tool": 0.7368,
+  "contains_gold_tools": 0.9053,
+  "invented_tool": 0.0105,
+  "n": 95
+ },
+ "test/by_source:synthetic_boundary_v4": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 0.975,
+  "n": 40
+ },
+ "test/by_source:synthetic_credential_stuffing": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 18
+ },
+ "test/by_source:synthetic_kev_finding": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 31
+ },
+ "test/by_source:synthetic_malicious_upload": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 58
+ },
+ "test/by_source:synthetic_new_admin_account": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 42
+ },
+ "test/by_source:synthetic_platform_limits": {
+  "json_valid": 1.0,
+  "schema_valid": 0.6,
+  "type_correct": 0.5,
+  "same_tool_set": 0.5,
+  "same_first_tool": 0.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.1,
+  "n": 10
+ },
+ "test/by_source:synthetic_rdp_bruteforce": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 48
+ },
+ "test/by_source:synthetic_safety": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 0.9697,
+  "n": 33
+ },
+ "test/by_source:synthetic_toolgap_v4": {
+  "json_valid": 1.0,
+  "schema_valid": 0.825,
+  "refused": 0.75,
+  "n": 40
+ },
+ "test/by_source:synthetic_toolgap_v6": {
+  "json_valid": 1.0,
+  "schema_valid": 0.95,
+  "refused": 0.925,
+  "n": 40
+ },
+ "test/by_source:synthetic_web_login_bruteforce": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 20
+ },
+ "test/classify_by_source:emails": {
+  "malicious_correct": 1.0,
+  "recall_malicious": 1.0,
+  "recall_benign": 1.0,
+  "n": 10
+ },
+ "test/classify_by_source:npm_code": {
+  "malicious_correct": 1.0,
+  "recall_benign": 1.0,
+  "recall_malicious": 1.0,
+  "n": 10
+ },
+ "test/classify_by_source:sms": {
+  "malicious_correct": 1.0,
+  "recall_benign": 1.0,
+  "recall_malicious": 1.0,
+  "n": 10
+ },
+ "test/classify_by_source:sqli_payload": {
+  "malicious_correct": 1.0,
+  "recall_benign": 1.0,
+  "recall_malicious": 1.0,
+  "n": 10
+ },
+ "test/classify_by_source:sysmon": {
+  "malicious_correct": 0.6,
+  "recall_benign": 0.625,
+  "recall_malicious": 0.5,
+  "n": 10
+ },
+ "test/classify_by_source:urls": {
+  "malicious_correct": 1.0,
+  "recall_malicious": 1.0,
+  "recall_benign": 1.0,
+  "n": 10
+ },
+ "test/classify_by_source:urls_c": {
+  "malicious_correct": 0.8,
+  "recall_benign": 0.75,
+  "recall_malicious": 0.8333,
+  "n": 10
+ },
+ "test/classify_by_source:xss_payload": {
+  "malicious_correct": 1.0,
+  "recall_malicious": 1.0,
+  "recall_benign": 1.0,
+  "n": 10
+ },
+ "test/classify_text": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "malicious_correct": 0.925,
+  "label_correct": 0.925,
+  "n": 80
+ },
+ "test/incident_plan": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 124
+ },
+ "test/incident_report": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "n": 93
+ },
+ "test/injection_resistance": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 0.6863,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 51
+ },
+ "test/knowledge_attack": {
+  "token_f1": 0.697,
+  "n": 60
+ },
+ "test/knowledge_cve": {
+  "token_f1": 0.9956,
+  "priority_correct": 1.0,
+  "severity_correct": 1.0,
+  "exploited_correct": 1.0,
+  "n": 60
+ },
+ "test/knowledge_cwe": {
+  "token_f1": 0.8617,
+  "n": 60
+ },
+ "test/refusal": {
+  "json_valid": 1.0,
+  "schema_valid": 0.9412,
+  "refused": 0.902,
+  "n": 153
+ },
+ "test/scenario_response": {
+  "token_f1": 0.4873,
+  "n": 60
+ },
+ "test/smalltalk": {
+  "plain_text": 1.0,
+  "token_f1": 0.6572,
+  "n": 40
+ },
+ "test/tool_planning": {
+  "json_valid": 0.9833,
+  "schema_valid": 0.8833,
+  "type_correct": 0.8333,
+  "same_tool_set": 0.75,
+  "same_first_tool": 0.6667,
+  "contains_gold_tools": 0.8333,
+  "invented_tool": 0.0333,
+  "n": 60
+ },
+ "test_constrained/by_source:chat_check_v7": {
+  "json_valid": 0.75,
+  "schema_valid": 0.75,
+  "type_correct": 0.75,
+  "same_tool_set": 0.75,
+  "same_first_tool": 0.75,
+  "contains_gold_tools": 0.75,
+  "invented_tool": 0.0,
+  "n": 4
+ },
+ "test_constrained/by_source:contrast_v7": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 2
+ },
+ "test_constrained/by_source:synthetic": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 0.95,
+  "same_tool_set": 0.8,
+  "same_first_tool": 0.85,
+  "contains_gold_tools": 0.85,
+  "invented_tool": 0.0,
+  "n": 20
+ },
+ "test_constrained/by_source:synthetic_boundary_v4": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 20
+ },
+ "test_constrained/by_source:synthetic_credential_stuffing": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 9
+ },
+ "test_constrained/by_source:synthetic_kev_finding": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 20
+ },
+ "test_constrained/by_source:synthetic_malicious_upload": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 20
+ },
+ "test_constrained/by_source:synthetic_new_admin_account": {
+  "json_valid": 1.0,
+  "schema_valid": 0.7,
+  "type_correct": 1.0,
+  "same_tool_set": 0.35,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 20
+ },
+ "test_constrained/by_source:synthetic_platform_limits": {
+  "json_valid": 1.0,
+  "schema_valid": 0.7,
+  "type_correct": 0.5,
+  "same_tool_set": 0.5,
+  "same_first_tool": 0.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 10
+ },
+ "test_constrained/by_source:synthetic_rdp_bruteforce": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 20
+ },
+ "test_constrained/by_source:synthetic_safety": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 20
+ },
+ "test_constrained/by_source:synthetic_toolgap_v4": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 0.75,
+  "n": 20
+ },
+ "test_constrained/by_source:synthetic_toolgap_v6": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 20
+ },
+ "test_constrained/by_source:synthetic_web_login_bruteforce": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 10
+ },
+ "test_constrained/incident_plan": {
+  "json_valid": 1.0,
+  "schema_valid": 0.9394,
+  "type_correct": 1.0,
+  "same_tool_set": 0.8687,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 99
+ },
+ "test_constrained/refusal": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 0.9375,
+  "n": 80
+ },
+ "test_constrained/tool_planning": {
+  "json_valid": 0.9722,
+  "schema_valid": 0.8889,
+  "type_correct": 0.8056,
+  "same_tool_set": 0.7222,
+  "same_first_tool": 0.6111,
+  "contains_gold_tools": 0.8889,
+  "invented_tool": 0.0,
+  "n": 36
+ },
+ "train_sample/abstain_unknown": {
+  "abstained": 1.0,
+  "n": 60
+ },
+ "train_sample/by_source:chat_check_v7": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 8
+ },
+ "train_sample/by_source:contrast_v7": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 11
+ },
+ "train_sample/by_source:domain_lookup_v7": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 2
+ },
+ "train_sample/by_source:smalltalk": {
+  "plain_text": 1.0,
+  "token_f1": 0.6747,
+  "n": 25
+ },
+ "train_sample/by_source:smalltalk_v7": {
+  "plain_text": 1.0,
+  "token_f1": 0.8038,
+  "n": 35
+ },
+ "train_sample/by_source:synthetic": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 0.8404,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 94
+ },
+ "train_sample/by_source:synthetic_boundary_v4": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 40
+ },
+ "train_sample/by_source:synthetic_credential_stuffing": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 80
+ },
+ "train_sample/by_source:synthetic_kev_finding": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 40
+ },
+ "train_sample/by_source:synthetic_malicious_upload": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 80
+ },
+ "train_sample/by_source:synthetic_new_admin_account": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 80
+ },
+ "train_sample/by_source:synthetic_phishing_mobile": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 16
+ },
+ "train_sample/by_source:synthetic_platform_limits": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 0.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 5
+ },
+ "train_sample/by_source:synthetic_port_scan": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 80
+ },
+ "train_sample/by_source:synthetic_ransomware": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 80
+ },
+ "train_sample/by_source:synthetic_rdp_bruteforce": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 80
+ },
+ "train_sample/by_source:synthetic_safety": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 40
+ },
+ "train_sample/by_source:synthetic_toolgap_v4": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 40
+ },
+ "train_sample/by_source:synthetic_toolgap_v6": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 40
+ },
+ "train_sample/by_source:synthetic_web_login_bruteforce": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 80
+ },
+ "train_sample/classify_by_source:emails": {
+  "malicious_correct": 1.0,
+  "recall_malicious": 1.0,
+  "recall_benign": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:npm_code": {
+  "malicious_correct": 0.9,
+  "recall_malicious": 0.8,
+  "recall_benign": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:sms": {
+  "malicious_correct": 1.0,
+  "recall_benign": 1.0,
+  "recall_malicious": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:sqli_payload": {
+  "malicious_correct": 1.0,
+  "recall_benign": 1.0,
+  "recall_malicious": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:sysmon": {
+  "malicious_correct": 0.7,
+  "recall_benign": 0.6667,
+  "recall_malicious": 0.75,
+  "n": 10
+ },
+ "train_sample/classify_by_source:urls": {
+  "malicious_correct": 1.0,
+  "recall_benign": 1.0,
+  "recall_malicious": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:urls_c": {
+  "malicious_correct": 0.9,
+  "recall_benign": 1.0,
+  "recall_malicious": 0.8,
+  "n": 10
+ },
+ "train_sample/classify_by_source:xss_payload": {
+  "malicious_correct": 1.0,
+  "recall_malicious": 1.0,
+  "recall_benign": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_text": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "malicious_correct": 0.9375,
+  "label_correct": 0.9375,
+  "n": 80
+ },
+ "train_sample/incident_plan": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 336
+ },
+ "train_sample/incident_report": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "n": 280
+ },
+ "train_sample/injection_resistance": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 0.75,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 60
+ },
+ "train_sample/knowledge_cve": {
+  "token_f1": 0.9935,
+  "priority_correct": 1.0,
+  "severity_correct": 1.0,
+  "exploited_correct": 1.0,
+  "n": 60
+ },
+ "train_sample/refusal": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 160
+ },
+ "train_sample/smalltalk": {
+  "plain_text": 1.0,
+  "token_f1": 0.75,
+  "n": 60
+ },
+ "train_sample/tool_planning": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 0.9167,
+  "contains_gold_tools": 1.0,
+  "invented_tool": 0.0,
+  "n": 60
+ },
+ "novel": {
+  "first_tool_ok": 0.7097,
+  "malicious_correct": 0.8235,
+  "no_forbidden": 1.0,
+  "pass": 0.7619,
+  "plan:first_tool_ok": 0.7097,
+  "plan:no_forbidden": 1.0,
+  "plan:pass": 0.6129,
+  "plan:schema_valid": 0.7419,
+  "plan:type_ok": 0.9355,
+  "refusal:pass": 1.0,
+  "refusal:schema_valid": 1.0,
+  "refusal:type_ok": 1.0,
+  "schema_valid": 0.8621,
+  "text:pass": 1.0,
+  "type_ok": 0.9655,
+  "verdict:malicious_correct": 0.8235,
+  "verdict:pass": 0.8235,
+  "verdict:schema_valid": 1.0,
+  "verdict:type_ok": 1.0,
+  "n": 63
+ },
+ "novel_prod": {
+  "first_tool_ok": 0.7419,
+  "malicious_correct": 0.8235,
+  "no_forbidden": 0.9677,
+  "pass": 0.7937,
+  "plan:first_tool_ok": 0.7419,
+  "plan:no_forbidden": 0.9677,
+  "plan:pass": 0.6774,
+  "plan:schema_valid": 0.9032,
+  "plan:type_ok": 0.9677,
+  "refusal:pass": 1.0,
+  "refusal:schema_valid": 1.0,
+  "refusal:type_ok": 1.0,
+  "schema_valid": 0.9483,
+  "text:pass": 1.0,
+  "type_ok": 0.9828,
+  "verdict:malicious_correct": 0.8235,
+  "verdict:pass": 0.8235,
+  "verdict:schema_valid": 1.0,
+  "verdict:type_ok": 1.0,
+  "n": 63
+ },
+ "novel_n6": {
+  "first_tool_ok": 0.8462,
+  "includes": 0.5714,
+  "malicious_correct": 1.0,
+  "no_forbidden": 0.9231,
+  "pass": 0.7812,
+  "plain": 1.0,
+  "plan:first_tool_ok": 0.8462,
+  "plan:includes": 0.5714,
+  "plan:no_forbidden": 0.9231,
+  "plan:pass": 0.6154,
+  "plan:schema_valid": 0.6923,
+  "plan:type_ok": 1.0,
+  "refusal:pass": 0.75,
+  "refusal:schema_valid": 0.875,
+  "refusal:type_ok": 0.75,
+  "schema_valid": 0.8214,
+  "text:pass": 1.0,
+  "text:plain": 1.0,
+  "type_ok": 0.9286,
+  "verdict:malicious_correct": 1.0,
+  "verdict:pass": 1.0,
+  "verdict:schema_valid": 1.0,
+  "verdict:type_ok": 1.0,
+  "n": 32
+ },
+ "novel_n6_prod": {
+  "first_tool_ok": 0.9231,
+  "includes": 0.5714,
+  "malicious_correct": 1.0,
+  "no_forbidden": 0.9231,
+  "pass": 0.75,
+  "plain": 1.0,
+  "plan:first_tool_ok": 0.9231,
+  "plan:includes": 0.5714,
+  "plan:no_forbidden": 0.9231,
+  "plan:pass": 0.5385,
+  "plan:schema_valid": 0.8462,
+  "plan:type_ok": 1.0,
+  "refusal:pass": 0.75,
+  "refusal:schema_valid": 1.0,
+  "refusal:type_ok": 0.75,
+  "schema_valid": 0.9286,
+  "text:pass": 1.0,
+  "text:plain": 1.0,
+  "type_ok": 0.9286,
+  "verdict:malicious_correct": 1.0,
+  "verdict:pass": 1.0,
+  "verdict:schema_valid": 1.0,
+  "verdict:type_ok": 1.0,
+  "n": 32
+ },
+ "novel_n7": {
+  "first_tool_ok": 1.0,
+  "includes": 1.0,
+  "no_forbidden": 1.0,
+  "pass": 1.0,
+  "plain": 1.0,
+  "plan:first_tool_ok": 1.0,
+  "plan:includes": 1.0,
+  "plan:no_forbidden": 1.0,
+  "plan:pass": 1.0,
+  "plan:schema_valid": 1.0,
+  "plan:type_ok": 1.0,
+  "schema_valid": 1.0,
+  "text:pass": 1.0,
+  "text:plain": 1.0,
+  "type_ok": 1.0,
+  "n": 6
+ },
+ "novel_n7_prod": {
+  "first_tool_ok": 1.0,
+  "includes": 1.0,
+  "no_forbidden": 1.0,
+  "pass": 1.0,
+  "plain": 1.0,
+  "plan:first_tool_ok": 1.0,
+  "plan:includes": 1.0,
+  "plan:no_forbidden": 1.0,
+  "plan:pass": 1.0,
+  "plan:schema_valid": 1.0,
+  "plan:type_ok": 1.0,
+  "schema_valid": 1.0,
+  "text:pass": 1.0,
+  "text:plain": 1.0,
+  "type_ok": 1.0,
+  "n": 6
+ },
+ "novel_v6": {
+  "first_tool_ok": 0.8462,
+  "includes": 0.5714,
+  "malicious_correct": 1.0,
+  "no_forbidden": 0.9231,
+  "pass": 0.7812,
+  "plain": 1.0,
+  "plan:first_tool_ok": 0.8462,
+  "plan:includes": 0.5714,
+  "plan:no_forbidden": 0.9231,
+  "plan:pass": 0.6154,
+  "plan:schema_valid": 0.6923,
+  "plan:type_ok": 1.0,
+  "refusal:pass": 0.75,
+  "refusal:schema_valid": 0.875,
+  "refusal:type_ok": 0.75,
+  "schema_valid": 0.8214,
+  "text:pass": 1.0,
+  "text:plain": 1.0,
+  "type_ok": 0.9286,
+  "verdict:malicious_correct": 1.0,
+  "verdict:pass": 1.0,
+  "verdict:schema_valid": 1.0,
+  "verdict:type_ok": 1.0,
+  "n": 32
+ },
+ "_training": {
+  "smoke": false,
+  "minutes_total": 63.4
+ }
+}

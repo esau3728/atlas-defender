@@ -1,0 +1,35 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Model weights and adapters (GBs; GitHub rejects files over 100 MB). Re-download with the Kaggle CLI.
+defender/models/
+*.safetensors
+*.bin
+*.pt
+*.gguf
+defender/kaggle/adapters_*/
+
+# Datasets: raw downloads, cleaned tables and generated training sets (several GB, third-party licences).
+# Keep only the hand-written test sets and the stats/manifests that describe each version.
+defender/data/raw/
+defender/data/clean/
+defender/data/*.log
+defender/data/train*/*
+!defender/data/train*/novel.jsonl
+!defender/data/train*/stats.json
+!defender/data/train*/manifest.json
+defender/kaggle/dataset*/
+
+# Kaggle run outputs: keep the metrics, drop adapters, predictions and logs
+defender/kaggle/out_*/*
+!defender/kaggle/out_*/metrics*.json
+!defender/kaggle/out_*/results.json
+*.log
+
+# Scratch outputs and runtime logs
+defender/scratch/out/
+defender/infer/dryrun_audit.jsonl
+defender/infer/sessions/

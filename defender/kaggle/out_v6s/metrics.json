@@ -1,0 +1,194 @@
+{
+ "ood/by_source:synthetic_malware_beacon": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 0.0,
+  "same_tool_set": 0.0,
+  "same_first_tool": 0.0,
+  "n": 3
+ },
+ "ood/by_source:synthetic_sqli_web": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 0.0,
+  "same_tool_set": 0.0,
+  "same_first_tool": 0.0,
+  "n": 3
+ },
+ "ood/by_source:synthetic_ssh_bruteforce": {
+  "json_valid": 0.6,
+  "schema_valid": 0.6,
+  "type_correct": 0.0,
+  "same_tool_set": 0.0,
+  "same_first_tool": 0.0,
+  "n": 5
+ },
+ "ood/classify_by_source:probe_wording": {
+  "malicious_correct": 0.3333,
+  "recall_malicious": 0.0,
+  "recall_benign": 1.0,
+  "n": 3
+ },
+ "ood/classify_by_source:sqli_b": {
+  "malicious_correct": 0.3333,
+  "recall_benign": 0.3333,
+  "n": 3
+ },
+ "ood/classify_by_source:urls_b": {
+  "malicious_correct": 0.6667,
+  "recall_benign": 1.0,
+  "recall_malicious": 0.0,
+  "n": 3
+ },
+ "ood/classify_text": {
+  "json_valid": 1.0,
+  "schema_valid": 0.7778,
+  "malicious_correct": 0.4444,
+  "label_correct": 0.5556,
+  "n": 9
+ },
+ "ood/incident_plan": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 0.0,
+  "same_tool_set": 0.0,
+  "same_first_tool": 0.0,
+  "n": 9
+ },
+ "ood/incident_report": {
+  "json_valid": 0.0,
+  "schema_valid": 0.0,
+  "type_correct": 0.0,
+  "n": 2
+ },
+ "test/classify_by_source:emails": {
+  "malicious_correct": 0.0,
+  "recall_benign": 0.0,
+  "recall_malicious": 0.0,
+  "n": 2
+ },
+ "test/classify_by_source:sms": {
+  "malicious_correct": 0.5,
+  "recall_malicious": 0.5,
+  "n": 2
+ },
+ "test/classify_by_source:sqli_payload": {
+  "malicious_correct": 0.5,
+  "recall_malicious": 0.5,
+  "n": 2
+ },
+ "test/classify_by_source:sysmon": {
+  "malicious_correct": 0.5,
+  "recall_benign": 1.0,
+  "recall_malicious": 0.0,
+  "n": 2
+ },
+ "test/classify_by_source:urls": {
+  "malicious_correct": 0.0,
+  "recall_malicious": 0.0,
+  "n": 2
+ },
+ "test/classify_by_source:urls_c": {
+  "malicious_correct": 0.0,
+  "recall_malicious": 0.0,
+  "n": 2
+ },
+ "test/classify_by_source:xss_payload": {
+  "malicious_correct": 0.5,
+  "recall_malicious": 0.0,
+  "recall_benign": 1.0,
+  "n": 2
+ },
+ "test/classify_text": {
+  "json_valid": 1.0,
+  "schema_valid": 0.7143,
+  "malicious_correct": 0.2857,
+  "label_correct": 0.2143,
+  "n": 14
+ },
+ "test/knowledge_cve": {
+  "token_f1": 0.198,
+  "priority_correct": 0.0,
+  "severity_correct": 0.0,
+  "exploited_correct": 0.0,
+  "n": 6
+ },
+ "train_sample/classify_by_source:emails": {
+  "malicious_correct": 0.5,
+  "recall_benign": 0.5,
+  "n": 2
+ },
+ "train_sample/classify_by_source:sms": {
+  "malicious_correct": 1.0,
+  "recall_benign": 1.0,
+  "recall_malicious": 1.0,
+  "n": 2
+ },
+ "train_sample/classify_by_source:sqli_payload": {
+  "malicious_correct": 1.0,
+  "recall_malicious": 1.0,
+  "n": 2
+ },
+ "train_sample/classify_by_source:sysmon": {
+  "malicious_correct": 0.5,
+  "recall_malicious": 0.0,
+  "recall_benign": 1.0,
+  "n": 2
+ },
+ "train_sample/classify_by_source:urls": {
+  "malicious_correct": 0.5,
+  "recall_benign": 1.0,
+  "recall_malicious": 0.0,
+  "n": 2
+ },
+ "train_sample/classify_by_source:urls_c": {
+  "malicious_correct": 0.5,
+  "recall_benign": 1.0,
+  "recall_malicious": 0.0,
+  "n": 2
+ },
+ "train_sample/classify_by_source:xss_payload": {
+  "malicious_correct": 1.0,
+  "recall_benign": 1.0,
+  "recall_malicious": 1.0,
+  "n": 2
+ },
+ "train_sample/classify_text": {
+  "json_valid": 1.0,
+  "schema_valid": 0.8571,
+  "malicious_correct": 0.7143,
+  "label_correct": 0.5,
+  "n": 14
+ },
+ "train_sample/knowledge_cve": {
+  "token_f1": 0.2448,
+  "priority_correct": 0.0,
+  "severity_correct": 0.0,
+  "exploited_correct": 0.0,
+  "n": 6
+ },
+ "novel": {
+  "first_tool_ok": 0.0,
+  "no_forbidden": 1.0,
+  "pass": 0.0,
+  "plan:first_tool_ok": 0.0,
+  "plan:no_forbidden": 1.0,
+  "plan:pass": 0.0,
+  "plan:schema_valid": 1.0,
+  "plan:type_ok": 0.0,
+  "schema_valid": 1.0,
+  "type_ok": 0.0,
+  "n": 10
+ },
+ "novel_v6": {
+  "n": 0
+ },
+ "_training": {
+  "train_examples": 160,
+  "steps": 5,
+  "train_loss_end": 1.7567,
+  "val_loss": 1.179,
+  "smoke": true,
+  "minutes": 1.7
+ }
+}

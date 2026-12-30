@@ -1,0 +1,63 @@
+{
+ "built_from": "data/train_v6 (frozen) + Task line + additions",
+ "edits": {
+  "beacon_gold_edited": 70,
+  "dropped_leaky_test": 2
+ },
+ "validator_rejections_in_additions": 0,
+ "counts": {
+  "train": 63069,
+  "val": 6655,
+  "test": 7535,
+  "ood": 4739
+ },
+ "by_adapter": {
+  "train": {
+   "explain": 19329,
+   "act": 15468,
+   "verdict": 28272
+  },
+  "val": {
+   "verdict": 2737,
+   "act": 1483,
+   "explain": 2435
+  },
+  "test": {
+   "verdict": 3467,
+   "explain": 2447,
+   "act": 1621
+  },
+  "ood": {
+   "verdict": 4079,
+   "act": 660
+  }
+ },
+ "by_tag_train": {
+  "Task: explain": 19329,
+  "Task: alert": 1832,
+  "Task: chat": 12141,
+  "Task: verdict": 28272,
+  "Task: report": 1495
+ },
+ "additions": {
+  "train": {
+   "contrast_v7": 801,
+   "chat_check_v7": 1122,
+   "domain_lookup_v7": 119,
+   "smalltalk_v7": 262
+  },
+  "val": {
+   "chat_check_v7": 61,
+   "contrast_v7": 84,
+   "domain_lookup_v7": 12,
+   "smalltalk_v7": 21
+  },
+  "test": {
+   "chat_check_v7": 61,
+   "contrast_v7": 81,
+   "smalltalk_v7": 19,
+   "domain_lookup_v7": 12
+  },
+  "ood": {}
+ }
+}

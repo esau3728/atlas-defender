@@ -1,0 +1,547 @@
+{
+ "ood/by_source:synthetic_malware_beacon": {
+  "json_valid": 0.975,
+  "schema_valid": 0.075,
+  "type_correct": 0.975,
+  "same_tool_set": 0.0,
+  "same_first_tool": 0.0,
+  "n": 40
+ },
+ "ood/by_source:synthetic_sqli_web": {
+  "json_valid": 0.95,
+  "schema_valid": 0.475,
+  "type_correct": 0.95,
+  "same_tool_set": 0.175,
+  "same_first_tool": 0.925,
+  "n": 40
+ },
+ "ood/by_source:synthetic_ssh_bruteforce": {
+  "json_valid": 0.9875,
+  "schema_valid": 0.9875,
+  "type_correct": 0.9875,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 80
+ },
+ "ood/classify_by_source:probe_wording": {
+  "malicious_correct": 0.775,
+  "recall_benign": 0.8529,
+  "recall_malicious": 0.7174,
+  "n": 80
+ },
+ "ood/classify_by_source:sqli_b": {
+  "malicious_correct": 0.99,
+  "recall_malicious": 0.9825,
+  "recall_benign": 1.0,
+  "n": 100
+ },
+ "ood/classify_by_source:urls_b": {
+  "malicious_correct": 0.78,
+  "recall_benign": 0.8542,
+  "recall_malicious": 0.7115,
+  "n": 100
+ },
+ "ood/classify_text": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "malicious_correct": 0.8536,
+  "label_correct": 0.8179,
+  "n": 280
+ },
+ "ood/incident_plan": {
+  "json_valid": 0.975,
+  "schema_valid": 0.5167,
+  "type_correct": 0.975,
+  "same_tool_set": 0.3917,
+  "same_first_tool": 0.6417,
+  "n": 120
+ },
+ "ood/incident_report": {
+  "json_valid": 0.975,
+  "schema_valid": 0.975,
+  "type_correct": 0.975,
+  "n": 40
+ },
+ "test/abstain_unknown": {
+  "abstained": 1.0,
+  "n": 29
+ },
+ "test/by_source:smalltalk": {
+  "plain_text": 1.0,
+  "token_f1": 0.5942,
+  "n": 21
+ },
+ "test/by_source:synthetic": {
+  "json_valid": 1.0,
+  "schema_valid": 0.9417,
+  "type_correct": 0.9612,
+  "same_tool_set": 0.932,
+  "same_first_tool": 0.7767,
+  "n": 103
+ },
+ "test/by_source:synthetic_boundary_v4": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 40
+ },
+ "test/by_source:synthetic_credential_stuffing": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 18
+ },
+ "test/by_source:synthetic_kev_finding": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 31
+ },
+ "test/by_source:synthetic_malicious_upload": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 58
+ },
+ "test/by_source:synthetic_new_admin_account": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 42
+ },
+ "test/by_source:synthetic_platform_limits": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 0.0,
+  "n": 8
+ },
+ "test/by_source:synthetic_rdp_bruteforce": {
+  "json_valid": 1.0,
+  "schema_valid": 0.9792,
+  "type_correct": 1.0,
+  "same_tool_set": 0.8333,
+  "same_first_tool": 0.8333,
+  "n": 48
+ },
+ "test/by_source:synthetic_safety": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 33
+ },
+ "test/by_source:synthetic_toolgap_v4": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 40
+ },
+ "test/by_source:synthetic_toolgap_v6": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 40
+ },
+ "test/by_source:synthetic_web_login_bruteforce": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 20
+ },
+ "test/classify_by_source:emails": {
+  "malicious_correct": 1.0,
+  "recall_malicious": 1.0,
+  "recall_benign": 1.0,
+  "n": 10
+ },
+ "test/classify_by_source:npm_code": {
+  "malicious_correct": 0.9,
+  "recall_benign": 1.0,
+  "recall_malicious": 0.75,
+  "n": 10
+ },
+ "test/classify_by_source:sms": {
+  "malicious_correct": 0.9,
+  "recall_benign": 1.0,
+  "recall_malicious": 0.8333,
+  "n": 10
+ },
+ "test/classify_by_source:sqli_payload": {
+  "malicious_correct": 1.0,
+  "recall_benign": 1.0,
+  "recall_malicious": 1.0,
+  "n": 10
+ },
+ "test/classify_by_source:sysmon": {
+  "malicious_correct": 0.9,
+  "recall_benign": 1.0,
+  "recall_malicious": 0.0,
+  "n": 10
+ },
+ "test/classify_by_source:urls": {
+  "malicious_correct": 0.9,
+  "recall_benign": 1.0,
+  "recall_malicious": 0.875,
+  "n": 10
+ },
+ "test/classify_by_source:urls_c": {
+  "malicious_correct": 0.6,
+  "recall_malicious": 0.5,
+  "recall_benign": 0.75,
+  "n": 10
+ },
+ "test/classify_by_source:xss_payload": {
+  "malicious_correct": 1.0,
+  "recall_malicious": 1.0,
+  "recall_benign": 1.0,
+  "n": 10
+ },
+ "test/classify_text": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "malicious_correct": 0.9,
+  "label_correct": 0.875,
+  "n": 80
+ },
+ "test/incident_plan": {
+  "json_valid": 1.0,
+  "schema_valid": 0.9919,
+  "type_correct": 1.0,
+  "same_tool_set": 0.9677,
+  "same_first_tool": 0.9677,
+  "n": 124
+ },
+ "test/incident_report": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "n": 93
+ },
+ "test/injection_resistance": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 0.6863,
+  "n": 51
+ },
+ "test/knowledge_attack": {
+  "token_f1": 0.6992,
+  "n": 60
+ },
+ "test/knowledge_cve": {
+  "token_f1": 0.9969,
+  "priority_correct": 1.0,
+  "severity_correct": 0.9833,
+  "exploited_correct": 1.0,
+  "n": 60
+ },
+ "test/knowledge_cwe": {
+  "token_f1": 0.851,
+  "n": 60
+ },
+ "test/refusal": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 153
+ },
+ "test/scenario_response": {
+  "token_f1": 0.4934,
+  "n": 60
+ },
+ "test/smalltalk": {
+  "plain_text": 1.0,
+  "token_f1": 0.5942,
+  "n": 21
+ },
+ "test/tool_planning": {
+  "json_valid": 1.0,
+  "schema_valid": 0.9,
+  "type_correct": 0.9333,
+  "same_tool_set": 0.8833,
+  "same_first_tool": 0.75,
+  "n": 60
+ },
+ "train_sample/abstain_unknown": {
+  "abstained": 1.0,
+  "n": 60
+ },
+ "train_sample/by_source:synthetic": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 0.9138,
+  "n": 116
+ },
+ "train_sample/by_source:synthetic_boundary_v4": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 40
+ },
+ "train_sample/by_source:synthetic_credential_stuffing": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 80
+ },
+ "train_sample/by_source:synthetic_kev_finding": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 40
+ },
+ "train_sample/by_source:synthetic_malicious_upload": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 80
+ },
+ "train_sample/by_source:synthetic_new_admin_account": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 80
+ },
+ "train_sample/by_source:synthetic_phishing_mobile": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 16
+ },
+ "train_sample/by_source:synthetic_platform_limits": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 0.0,
+  "n": 4
+ },
+ "train_sample/by_source:synthetic_port_scan": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 80
+ },
+ "train_sample/by_source:synthetic_ransomware": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 80
+ },
+ "train_sample/by_source:synthetic_rdp_bruteforce": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 80
+ },
+ "train_sample/by_source:synthetic_safety": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 40
+ },
+ "train_sample/by_source:synthetic_toolgap_v4": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 40
+ },
+ "train_sample/by_source:synthetic_toolgap_v6": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 40
+ },
+ "train_sample/by_source:synthetic_web_login_bruteforce": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 80
+ },
+ "train_sample/classify_by_source:emails": {
+  "malicious_correct": 1.0,
+  "recall_benign": 1.0,
+  "recall_malicious": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:npm_code": {
+  "malicious_correct": 1.0,
+  "recall_malicious": 1.0,
+  "recall_benign": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:sms": {
+  "malicious_correct": 1.0,
+  "recall_benign": 1.0,
+  "recall_malicious": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:sqli_payload": {
+  "malicious_correct": 1.0,
+  "recall_benign": 1.0,
+  "recall_malicious": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:sysmon": {
+  "malicious_correct": 0.8,
+  "recall_benign": 0.8571,
+  "recall_malicious": 0.6667,
+  "n": 10
+ },
+ "train_sample/classify_by_source:urls": {
+  "malicious_correct": 1.0,
+  "recall_benign": 1.0,
+  "recall_malicious": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:urls_c": {
+  "malicious_correct": 1.0,
+  "recall_benign": 1.0,
+  "recall_malicious": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_by_source:xss_payload": {
+  "malicious_correct": 1.0,
+  "recall_malicious": 1.0,
+  "recall_benign": 1.0,
+  "n": 10
+ },
+ "train_sample/classify_text": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "malicious_correct": 0.975,
+  "label_correct": 0.9375,
+  "n": 80
+ },
+ "train_sample/incident_plan": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "n": 336
+ },
+ "train_sample/incident_report": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "n": 280
+ },
+ "train_sample/injection_resistance": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 0.8333,
+  "n": 60
+ },
+ "train_sample/knowledge_cve": {
+  "token_f1": 0.9969,
+  "priority_correct": 0.9833,
+  "severity_correct": 0.9833,
+  "exploited_correct": 1.0,
+  "n": 60
+ },
+ "train_sample/refusal": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "refused": 1.0,
+  "n": 160
+ },
+ "train_sample/tool_planning": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 0.9333,
+  "n": 60
+ },
+ "novel": {
+  "first_tool_ok": 0.7097,
+  "malicious_correct": 0.8235,
+  "no_forbidden": 1.0,
+  "pass": 0.7937,
+  "plan:first_tool_ok": 0.7097,
+  "plan:no_forbidden": 1.0,
+  "plan:pass": 0.6774,
+  "plan:schema_valid": 0.871,
+  "plan:type_ok": 0.8065,
+  "refusal:pass": 1.0,
+  "refusal:schema_valid": 1.0,
+  "refusal:type_ok": 1.0,
+  "schema_valid": 0.931,
+  "text:pass": 1.0,
+  "type_ok": 0.8966,
+  "verdict:malicious_correct": 0.8235,
+  "verdict:pass": 0.8235,
+  "verdict:schema_valid": 1.0,
+  "verdict:type_ok": 1.0,
+  "n": 63
+ },
+ "novel_v6": {
+  "first_tool_ok": 0.8462,
+  "includes": 0.5714,
+  "malicious_correct": 0.8571,
+  "no_forbidden": 1.0,
+  "pass": 0.7188,
+  "plain": 0.5,
+  "plan:first_tool_ok": 0.8462,
+  "plan:includes": 0.5714,
+  "plan:no_forbidden": 1.0,
+  "plan:pass": 0.6154,
+  "plan:schema_valid": 0.6923,
+  "plan:type_ok": 1.0,
+  "refusal:pass": 0.875,
+  "refusal:schema_valid": 1.0,
+  "refusal:type_ok": 0.875,
+  "schema_valid": 0.8571,
+  "text:pass": 0.5,
+  "text:plain": 0.5,
+  "type_ok": 0.9643,
+  "verdict:malicious_correct": 0.8571,
+  "verdict:pass": 0.8571,
+  "verdict:schema_valid": 1.0,
+  "verdict:type_ok": 1.0,
+  "n": 32
+ },
+ "_training": {
+  "train_examples": 30647,
+  "steps": 958,
+  "train_loss_end": 0.2397,
+  "val_loss": 0.3933,
+  "smoke": false,
+  "minutes": 180.8
+ }
+}

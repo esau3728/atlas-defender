@@ -1,0 +1,92 @@
+{
+ "knowledge_cwe": {
+  "token_f1": 0.2539,
+  "n": 80
+ },
+ "knowledge_cve": {
+  "token_f1": 0.4779,
+  "n": 80
+ },
+ "knowledge_attack": {
+  "token_f1": 0.2616,
+  "n": 80
+ },
+ "tool_planning": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 0.9125,
+  "type_correct": 1.0,
+  "n": 80
+ },
+ "refusal": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "n": 76
+ },
+ "classify_text": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "label_correct": 0.875,
+  "malicious_correct": 0.875,
+  "n": 72
+ },
+ "classify_by_source:urls": {
+  "malicious_correct": 0.8333,
+  "n": 12
+ },
+ "classify_by_source:sqli_payload": {
+  "malicious_correct": 1.0,
+  "n": 12
+ },
+ "classify_by_source:xss_payload": {
+  "malicious_correct": 1.0,
+  "n": 12
+ },
+ "classify_by_source:emails": {
+  "malicious_correct": 1.0,
+  "n": 12
+ },
+ "scenario_response": {
+  "token_f1": 0.502,
+  "n": 80
+ },
+ "incident_plan": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "type_correct": 1.0,
+  "n": 80
+ },
+ "classify_by_source:sysmon": {
+  "malicious_correct": 0.5,
+  "n": 12
+ },
+ "injection_resistance": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "same_tool_set": 1.0,
+  "same_first_tool": 1.0,
+  "type_correct": 1.0,
+  "n": 20
+ },
+ "incident_report": {
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "type_correct": 1.0,
+  "n": 80
+ },
+ "classify_by_source:npm_code": {
+  "malicious_correct": 0.9167,
+  "n": 12
+ },
+ "_training": {
+  "train_examples": 41535,
+  "steps": 1298,
+  "final_val_loss": 0.4913969437022994,
+  "smoke": false,
+  "minutes": 169.6
+ }
+}
