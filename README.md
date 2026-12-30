@@ -5,6 +5,12 @@ from a scanner) into a plan of tool calls taken from a fixed allowlist, and repo
 happen. The model never gets a shell. In this version nothing is executed: the pipeline is a dry run, apart
 from a set of read-only checks.
 
+## Status: an educational project
+
+Atlas Defender is a learning project, not a product. Please do not use it in production or to protect real systems: it is a dry run, its guards have known gaps, and every plan must be checked by a person. The code is provided as is, without warranty (MIT licence, see [LICENSE](LICENSE)).
+
+Fellow learners and professionals are welcome to improve it: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## How it works
 
 `request -> task routing -> rule layer -> model -> guards -> validator -> policy -> dry-run report + audit log`
